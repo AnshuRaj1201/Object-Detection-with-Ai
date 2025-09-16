@@ -18,7 +18,7 @@ Object-Detection-with-Ai/ ├── Object_Detection_with_Ai.ipynb # Main Colab 
 
 To run the notebook:
 
-1. Open [Object_Detection_with_Ai.ipynb](https://github.com/ashishraj-hub/Object-Detection-with-Ai/blob/main/Object_Detection_with_Ai.ipynb) in Google Colab.
+1. Open [Object_Detection_with_Ai.ipynb](https://github.com/AnshuRaj1201/Object-Detection-with-Ai.git) in Google Colab.
 2. Follow the step-by-step instructions in the notebook.
 3. Upload your own images or use sample ones to test object detection.
 
